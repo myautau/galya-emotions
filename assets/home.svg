@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="116" height="4" viewBox="0 0 116 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="indicator">
+<rect width="116" height="4" rx="2" fill="#FF0000" style="mix-blend-mode:saturation"/>
+<rect width="116" height="4" rx="2" fill="white" style="mix-blend-mode:difference"/>
+<rect width="116" height="4" rx="2" fill="white" style="mix-blend-mode:saturation"/>
+<rect width="116" height="4" rx="2" fill="white" style="mix-blend-mode:overlay"/>
+<rect width="116" height="4" rx="2" fill="black" style="mix-blend-mode:overlay"/>
+<rect width="116" height="4" rx="2" fill="white" style="mix-blend-mode:overlay"/>
+<rect width="116" height="4" rx="2" fill="black" style="mix-blend-mode:overlay"/>
+<mask id="mask0_0_87" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="inf" y="inf" width="-nan" height="-nan">
+<g id="Items (Mask)">
+</g>
+</mask>
+<g mask="url(#mask0_0_87)">
+</g>
+</g>
+</svg>

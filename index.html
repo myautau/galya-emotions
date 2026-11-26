@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Галя — проверка Lottie</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<main class="workspace">
+  <div class="phone-space"><section class="phone" aria-label="Чат с Галей по макету Figma">
+    <div class="statusbar"><span>9:41</span><img src="./assets/status.svg" alt="Сеть, Wi-Fi, батарея"></div>
+    <header class="header">
+      <div class="nav-side"><button id="back" class="icon-button" aria-label="Сбросить пример"><img src="./assets/back.svg" alt=""></button></div>
+      <button id="avatar-replay" class="avatar" aria-label="Повторить анимацию Гали"><canvas id="galya" aria-label="Анимированная Галя"></canvas></button>
+      <div class="nav-side end"><button id="history" class="icon-button" aria-label="Информация о примере"><img src="./assets/history.svg" alt=""></button></div>
+    </header>
+    <div class="messages">
+      <div class="sent"><div class="bubble"><span id="message">Дай рецепт борща</span><img class="tail" src="./assets/bubble-tail.svg" alt=""></div></div>
+      <p class="thinking">Думаю над ответом</p>
+    </div>
+    <footer class="composer-panel">
+      <form id="composer" class="composer"><input id="prompt" placeholder="Спросите что-нибудь" aria-label="Сообщение Гале" autocomplete="off"><button id="send" class="send" type="submit" aria-label="Отправить сообщение"><img class="send-bg" src="./assets/send-bg.svg" alt=""><img class="send-icon" src="./assets/send.svg" alt=""></button></form>
+      <div class="home"><img src="./assets/home.svg" alt=""></div>
+    </footer>
+  </section></div>
+  <aside class="controls">
+    <span class="eyebrow">ПРОВЕРКА АНИМАЦИИ</span><h1>Галя в интерфейсе</h1>
+    <p class="intro">Экран из Figma. Анимация в шапке — в исходном размере 64 × 64.</p>
+    <button id="sequence-toggle" class="sequence-button" type="button" aria-pressed="false">Запустить все</button>
+    <p id="sequence-status" class="small" aria-live="polite" hidden></p>
+    <label for="animation">Анимация</label>
+    <select id="animation"><option value="hearts">Сердечки · без фона</option><option value="thinking">Галя думает · по Figma</option><option value="basket">Новая корзина · без фона</option><option value="cookThinking">Повар думает · без фона</option><option value="discount">Скидка · без фона</option><option value="cook">Повар · без фона</option><option value="transparent">Смех · без фона</option><option value="custom" hidden>Мой файл</option></select>
+    <div class="playback"><button id="play-toggle" type="button">Пауза</button><button id="restart" type="button">Сначала</button></div>
+    <label for="speed">Скорость</label><select id="speed"><option value="0.5">0,5×</option><option value="1" selected>1× · исходная</option><option value="2">2×</option></select>
+    <label class="check"><input type="checkbox" id="loop" checked> Повторять</label>
+    <button id="detail-toggle" class="secondary" aria-expanded="false">Увеличить до 256 × 256</button>
+    <div id="detail" hidden><div class="detail-surface"><canvas id="detail-canvas" aria-label="Увеличенная анимация Гали"></canvas></div><button id="background-toggle" type="button">Тёмная подложка</button><p class="small">Увеличенный просмотр деталей. В шапке размер остаётся 64 × 64.</p></div>
+    <label class="upload" for="file">Открыть другой .lottie / .json</label><input id="file" type="file" accept=".lottie,.json" hidden>
+    <p id="meta" class="meta">Загружаю анимацию…</p><p id="notice" class="notice" aria-live="polite"></p>
+    <a class="source" href="https://www.figma.com/design/Fx8fsD7T9wdhN7I3UgSJkj/?node-id=1904-342183" target="_blank" rel="noreferrer">Макет в Figma ↗</a>
+  </aside>
+</main>
+<script type="module" src="./app.js"></script>
+</body></html>
