@@ -55,3 +55,5 @@ $('#back').addEventListener('click',()=>{$('#message').textContent='Дай ре�
 $('#history').addEventListener('click',()=>{$('#notice').textContent='Локальный пример для проверки качества Lottie. История чата не подключена.';});
 
 $('#background-toggle').addEventListener('click',()=>{const dark=$('.detail-surface').classList.toggle('dark');$('#background-toggle').textContent=dark?'Светлая подложка':'Тёмная подложка';});
+
+startSequence();
